@@ -1,30 +1,44 @@
+
 <!doctype html>
 <html lang="ko">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>2027 새해 복주머니 이벤트</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>2027 새해 복주머니 이벤트</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main class="wrap">
-  <div class="spark s1">✦</div><div class="spark s2">✧</div>
+  <div class="spark s1">✦</div>
+  <div class="spark s2">✧</div>
+
   <p class="eyebrow">HAPPY NEW YEAR 2027</p>
   <h1>새해 복 많이 받으세요!</h1>
   <p class="sub">복주머니를 열고 행운의 쿠폰을 받아보세요</p>
+
   <section class="game">
     <div class="rope"></div>
+
     <button id="pouch" class="pouch" aria-label="복주머니 열기">
-      <span class="pouch-knot">福</span><span class="pouch-body">🧧</span>
+      <span class="pouch-knot">福</span>
+      <span class="pouch-body">🧧</span>
       <span class="pouch-tassel">✦</span>
     </button>
-    <p id="hint" class="hint">참여 코드를 입력하고 복주머니를 열어주세요!</p>
+
+    <p id="hint" class="hint">
+      복주머니를 눌러 행운의 쿠폰을 받아보세요!
+    </p>
+
     <div class="entry">
-      <input id="code" maxlength="8" autocomplete="off" placeholder="참여 코드 8자리" aria-label="참여 코드">
       <button id="openBtn">복주머니 열기</button>
     </div>
+
     <div id="result" class="result" aria-live="polite"></div>
   </section>
+
   <footer>행운 가득한 한 해 되세요 · PC방 새해 이벤트</footer>
 </main>
+
 <script src="app.js"></script>
-</body></html>
+</body>
+</html>
